@@ -65,14 +65,18 @@ frontend/dist
 
 ## Archivos importantes
 
-- `src/app/components/Dashboard.tsx`: vista principal.
-- `src/app/components/AulaDetalle.tsx`: detalle de aula.
-- `src/app/components/Alertas.tsx`: alertas del sistema.
-- `src/app/components/Horarios.tsx`: horarios.
-- `src/app/components/Reportes.tsx`: reportes.
-- `src/app/utils/mockData.ts`: datos simulados usados mientras se conecta la API real.
-- `src/app/services/realtime.ts`: cliente Socket.IO.
-- `src/app/store/realtimeStore.ts`: estado de eventos en tiempo real.
+Organizado por feature: cada pantalla vive en `src/app/features/<feature>/` y lo comun en `src/app/shared/`.
+
+- `src/app/features/dashboard/Dashboard.tsx`: vista principal.
+- `src/app/features/aulas/AulaDetalle.tsx` y `AulaCard.tsx`: detalle y tarjeta de aula.
+- `src/app/features/alertas/Alertas.tsx`: alertas del sistema.
+- `src/app/features/horarios/Horarios.tsx`: horarios.
+- `src/app/features/reportes/Reportes.tsx`: reportes.
+- `src/app/shared/layout/RootLayout.tsx`: layout y navegacion.
+- `src/app/shared/ui/`: componentes UI (shadcn).
+- `src/app/shared/mocks/mockData.ts`: datos simulados usados mientras se conecta la API real.
+- `src/app/shared/realtime/socket.ts`: cliente Socket.IO.
+- `src/app/shared/realtime/realtimeStore.ts`: estado de eventos en tiempo real.
 
 ## Integracion con backend
 

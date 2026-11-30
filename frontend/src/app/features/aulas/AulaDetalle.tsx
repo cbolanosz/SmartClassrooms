@@ -1,12 +1,12 @@
 import { useParams, Link } from "react-router";
-import { Card, CardContent, CardHeader, CardTitle } from "./ui/card";
-import { Badge } from "./ui/badge";
-import { Button } from "./ui/button";
+import { Card, CardContent, CardHeader, CardTitle } from "../../shared/ui/card";
+import { Badge } from "../../shared/ui/badge";
+import { Button } from "../../shared/ui/button";
 import {
   ArrowLeft, Wifi, Bluetooth, Activity, Users,
   TrendingUp, Clock, Download, Radio
 } from "lucide-react";
-import { aulas, calcularEstadisticas, generarDatosHistoricos } from "../utils/mockData";
+import { aulas, calcularEstadisticas, generarDatosHistoricos } from "../../shared/mocks/mockData";
 import type { ReactNode } from "react";
 
 export function AulaDetalle() {

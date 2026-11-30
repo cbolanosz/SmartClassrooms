@@ -1,13 +1,13 @@
 import { useState } from "react";
-import { Card, CardContent, CardHeader, CardTitle } from "./ui/card";
-import { Badge } from "./ui/badge";
-import { Button } from "./ui/button";
+import { Card, CardContent, CardHeader, CardTitle } from "../../shared/ui/card";
+import { Badge } from "../../shared/ui/badge";
+import { Button } from "../../shared/ui/button";
 import { 
   AlertTriangle, CheckCircle, XCircle, Clock, 
   Filter, ArrowUpDown 
 } from "lucide-react";
-import { alertas, aulas } from "../utils/mockData";
-import { cn } from "./ui/utils";
+import { alertas, aulas } from "../../shared/mocks/mockData";
+import { cn } from "../../shared/ui/utils";
 
 type FiltroTipo = 'TODAS' | 'OCUPACION_IRREGULAR' | 'CLASE_NO_DICTADA' | 'SOBRECUPO' | 'MANTENIMIENTO';
 type FiltroPrioridad = 'TODAS' | 'ALTA' | 'MEDIA' | 'BAJA';

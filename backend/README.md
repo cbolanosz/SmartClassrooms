@@ -133,10 +133,14 @@ Cuando llega una deteccion valida, el backend:
 
 ## Archivos importantes
 
-- `src/server.ts`: arranque de Express, Socket.IO, MQTT y cron jobs.
-- `src/mqtt/client.ts`: suscripcion MQTT y persistencia de detecciones.
-- `src/routes/classrooms.ts`: endpoints de aulas y lecturas.
-- `src/routes/alerts.ts`: endpoints de alertas.
-- `src/jobs/alerts.ts`: tarea programada para detectar dispositivos sin lecturas.
+Monolito modular organizado por dominio. Cada modulo en `src/modules/` tiene sus capas:
+`*.routes.ts` (HTTP) -> `*.service.ts` (reglas de negocio) -> `*.repository.ts` (Prisma).
+
+- `src/server.ts`: composicion; crea repositorios y servicios, monta rutas, MQTT y cron jobs.
+- `src/shared/`: configuracion, cliente Prisma y servidor Socket.IO.
+- `src/modules/classrooms/`: listado de aulas con su ultima lectura y alertas abiertas.
+- `src/modules/occupancy/`: suscripcion MQTT, persistencia de detecciones y endpoint de lecturas.
+- `src/modules/alerts/`: endpoints de alertas, tarea programada y reglas.
+- `src/modules/alerts/rules/`: una regla de alerta por archivo; se registran en `server.ts`.
 - `prisma/schema.prisma`: modelo de datos.
 - `prisma/seed.ts`: datos iniciales.

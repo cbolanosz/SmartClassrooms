@@ -1,6 +1,6 @@
 import { Link, Outlet, useLocation } from "react-router";
 import { Building2, LayoutDashboard, AlertTriangle, FileText, Calendar } from "lucide-react";
-import { cn } from "./ui/utils";
+import { cn } from "../ui/utils";
 
 export function RootLayout() {
   const location = useLocation();

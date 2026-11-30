@@ -1,11 +1,11 @@
-import { Card, CardContent, CardHeader, CardTitle } from "./ui/card";
-import { Badge } from "./ui/badge";
+import { Card, CardContent, CardHeader, CardTitle } from "../../shared/ui/card";
+import { Badge } from "../../shared/ui/badge";
 import { 
   Table, TableBody, TableCell, TableHead, 
   TableHeader, TableRow 
-} from "./ui/table";
+} from "../../shared/ui/table";
 import { Calendar, Clock, User, Users, CheckCircle, XCircle, AlertTriangle } from "lucide-react";
-import { horarios, aulas } from "../utils/mockData";
+import { horarios, aulas } from "../../shared/mocks/mockData";
 
 export function Horarios() {
   const diasSemana = ['Lunes', 'Martes', 'Miércoles', 'Jueves', 'Viernes'];

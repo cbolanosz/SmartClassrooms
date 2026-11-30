@@ -1,10 +1,10 @@
 import { Link } from "react-router";
-import { Card, CardContent } from "./ui/card";
-import { Badge } from "./ui/badge";
+import { Card, CardContent } from "../../shared/ui/card";
+import { Badge } from "../../shared/ui/badge";
 import { Wifi, Bluetooth, Activity, Users, ArrowRight } from "lucide-react";
 import type { ReactNode } from "react";
-import { Aula } from "../utils/mockData";
-import { cn } from "./ui/utils";
+import { Aula } from "../../shared/mocks/mockData";
+import { cn } from "../../shared/ui/utils";
 
 interface AulaCardProps {
   aula: Aula;

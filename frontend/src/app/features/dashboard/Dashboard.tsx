@@ -1,9 +1,9 @@
 import { useState, useEffect } from "react";
-import { AulaCard } from "./AulaCard";
-import { Card, CardContent, CardHeader, CardTitle } from "./ui/card";
+import { AulaCard } from "../aulas/AulaCard";
+import { Card, CardContent, CardHeader, CardTitle } from "../../shared/ui/card";
 import { Building2, Users, TrendingUp, Clock, AlertTriangle, Radio } from "lucide-react";
-import { aulas, alertas } from "../utils/mockData";
-import { Badge } from "./ui/badge";
+import { aulas, alertas } from "../../shared/mocks/mockData";
+import { Badge } from "../../shared/ui/badge";
 
 export function Dashboard() {
   const [currentTime, setCurrentTime] = useState(new Date());

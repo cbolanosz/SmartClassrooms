@@ -1,11 +1,11 @@
-import { Card, CardContent, CardHeader, CardTitle } from "./ui/card";
-import { Button } from "./ui/button";
-import { Badge } from "./ui/badge";
+import { Card, CardContent, CardHeader, CardTitle } from "../../shared/ui/card";
+import { Button } from "../../shared/ui/button";
+import { Badge } from "../../shared/ui/badge";
 import {
   FileText, Download, Calendar, TrendingUp,
   Building2, BarChart3, PieChart, FileSpreadsheet
 } from "lucide-react";
-import { aulas } from "../utils/mockData";
+import { aulas } from "../../shared/mocks/mockData";
 import type { ReactNode } from "react";
 
 export function Reportes() {

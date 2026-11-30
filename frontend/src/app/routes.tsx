@@ -1,10 +1,10 @@
 import { createBrowserRouter } from "react-router";
-import { RootLayout } from "./components/RootLayout";
-import { Dashboard } from "./components/Dashboard";
-import { AulaDetalle } from "./components/AulaDetalle";
-import { Alertas } from "./components/Alertas";
-import { Reportes } from "./components/Reportes";
-import { Horarios } from "./components/Horarios";
+import { RootLayout } from "./shared/layout/RootLayout";
+import { Dashboard } from "./features/dashboard/Dashboard";
+import { AulaDetalle } from "./features/aulas/AulaDetalle";
+import { Alertas } from "./features/alertas/Alertas";
+import { Reportes } from "./features/reportes/Reportes";
+import { Horarios } from "./features/horarios/Horarios";
 
 export const router = createBrowserRouter([
   {

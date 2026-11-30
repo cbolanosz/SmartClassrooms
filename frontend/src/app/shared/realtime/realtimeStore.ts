@@ -1,5 +1,5 @@
 import { create } from "zustand";
-import { socket, type OccupancyReadingEvent } from "../services/realtime";
+import { socket, type OccupancyReadingEvent } from "./socket";
 
 interface RealtimeState {
   connected: boolean;
